@@ -59,12 +59,11 @@ Career Goal
 </p>
 
 ---
-
 # ⚡ Tech Stack
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,html,css,mysql,git,github,vscode,figma"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,html,css,react,nodejs,express,mysql,aws,git,github,vscode,figma"/>
 
 </p>
 
@@ -73,6 +72,7 @@ Career Goal
 <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
 
 </p>
+
 
 ---
 
